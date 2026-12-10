@@ -1,10 +1,10 @@
-/* Coleta no Tablet — service worker (Rev. 2.0)
+/* Coleta no Tablet — service worker (Rev. 2.1)
  * Guarda os arquivos do app no iPad para abrir sem internet.
  * Estratégia: responde do cache (abre na hora, mesmo offline) e, se houver
  * internet, atualiza o cache em segundo plano — a versão nova entra na
  * próxima abertura. As LEITURAS não passam por aqui: ficam no localStorage.
  */
-const CACHE = 'coleta-tablet-2.0';
+const CACHE = 'coleta-tablet-2.1';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (ev) => {
